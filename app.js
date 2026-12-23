@@ -120,7 +120,8 @@ if (!calm) {
     .fromTo(".pan-text h2", { fontStretch: "62%" }, { fontStretch: "125%", duration: .7 }, 0);
 
   $$(".par").forEach(i => gsap.fromTo(i, { yPercent: -7 }, { yPercent: 7, ease: "none", scrollTrigger: { trigger: i.parentNode, start: "top bottom", end: "bottom top", scrub: true } }));
-  $$(".sign").forEach(e => gsap.from(e, { rotation: -80, duration: 1.5, ease: "elastic.out(1,.45)", scrollTrigger: { trigger: e.parentNode, start: "bottom 98%" } }));
+  $$(".sign").forEach(e => gsap.timeline({ scrollTrigger: { trigger: e.parentNode, start: "bottom 98%" } })
+    .from(e, { rotation: -80, duration: 1.5, ease: "elastic.out(1,.45)" }, 0).from(e, { autoAlpha: 0, duration: .15 }, 0));
   gsap.from(".bar", { rotation: 14, x: 120, duration: 1, ease: "back.out(1.4)", scrollTrigger: { trigger: ".choc", start: "top 80%" } });
 }
 
