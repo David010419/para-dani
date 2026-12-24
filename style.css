@@ -146,7 +146,7 @@ figure{position:relative}
 .plane{fill:var(--red)}
 .ticket dl{display:grid;grid-template-columns:1.7fr 1fr 1.2fr;gap:12px 20px;padding:12px 26px 24px}
 dt{font-size:.8em;color:#51626F}
-dd{margin:0;font-weight:700;font-size:1.05em;line-height:1.25}
+dd{margin:0;text-wrap:balance;font-weight:700;font-size:1.05em;line-height:1.25}
 .t-stub img{height:auto;flex:1;min-height:110px;max-height:170px}
 .t-stub img[src*=ginebra]{object-position:50% 80%}
 .t-stub p{padding:12px 22px 8px}
@@ -157,9 +157,6 @@ dd{margin:0;font-weight:700;font-size:1.05em;line-height:1.25}
 .acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px}
 footer{background:var(--deep);color:#fff;padding:32px var(--pad);font-size:15px;display:grid;gap:12px}
 footer p{max-width:70ch}
-footer a{color:#fff;overflow-wrap:anywhere}
-summary{cursor:pointer;padding:6px 0}
-footer ul{padding-left:20px;margin-top:10px}
 
 @media(max-width:799px){
  .practice,.butter{display:flex;flex-direction:column;align-items:stretch;gap:76px}
@@ -202,13 +199,4 @@ footer ul{padding-left:20px;margin-top:10px}
  .caps{gap:16px}
  .caps li{grid-area:auto;opacity:1;visibility:visible}
  .sill{grid-template-columns:1fr}
-}
-@media print{
- @page{size:A4;margin:14mm}
- *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
- body,.final{background:#fff}
- .intro,.train,.practice,.neu,.butter,.final>h2,.board,.slot,.confetti,.bye,footer{display:none!important}
- .final{padding:0}
- .ticket{grid-template-columns:1fr 200px!important;transform:none!important;filter:none;break-inside:avoid;border:1px solid #B6C1C9;border-radius:8px}
- .t-route strong{font-size:54px}
 }

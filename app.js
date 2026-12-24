@@ -1,8 +1,9 @@
-/* Datos del regalo: cambia aquí la fecha cuando sepas el día exacto. */
+/* Datos del regalo */
 const REGALO = {
   nombre: "Daniel Castillo Gallardo",
-  fecha: "Marzo de 2027",
-  panel: ["ALICANTE", "GINEBRA", "MARZO 2027"], // máximo 10 letras por línea
+  ida: "24 de febrero de 2027",
+  vuelta: "3 de marzo de 2027",
+  panel: ["ALICANTE", "GINEBRA", "24 FEBRERO"], // máximo 10 letras por línea
 };
 
 const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
@@ -236,5 +237,4 @@ if (calm) {
     t.addEventListener("pointerleave", () => gsap.to(t, { rotationX: 0, rotationY: 0, duration: .7 }));
   });
 }
-$(".print").addEventListener("click", () => print());
 document.fonts.ready.then(() => { if (!opened && !opening()) wrapGift(); ScrollTrigger.refresh(); });
